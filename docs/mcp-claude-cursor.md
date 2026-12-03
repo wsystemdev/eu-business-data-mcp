@@ -21,7 +21,7 @@ Live values: https://api.wsystem.dev/mcp/limits. When a limit is reached, the to
 
 ## API key
 <a id="api-key"></a>
-Keys: https://wsystem.dev/pricing (Starter EUR 19/month, 5,000 units; Pro EUR 49/month, 25,000 units; there is no free key, the free tier needs none). Send it as the header `X-API-Key: <key>` (or `Authorization: Bearer <key>`). Don't put it in the URL: the server doesn't read keys from query parameters, and [Anthropic's connector docs](https://claude.com/docs/connectors/building/authentication) say credentials must not go there.
+Free key (work email, no card, 500 units/month): https://api.wsystem.dev/account/free-key?ref=mcp-github; paid keys: https://wsystem.dev/pricing (Starter EUR 19/month, 5,000 units; Pro EUR 49/month, 25,000 units). The keyless free tier needs no key. Send it as the header `X-API-Key: <key>` (or `Authorization: Bearer <key>`). Don't put it in the URL: the server doesn't read keys from query parameters, and [Anthropic's connector docs](https://claude.com/docs/connectors/building/authentication) say credentials must not go there.
 
 - **Claude.ai / Claude Desktop custom connector:** add the connector with **No sign in**, open **Request headers**, pick `x-api-key` and paste the key. Anthropic says Request headers are in beta and [available to a limited set of organizations](https://claude.com/docs/connectors/custom/remote-mcp#authenticate-with-request-headers); headers can't be changed after adding (remove and re-add the connector). On Team/Enterprise the key is shared by everyone using that connector.
 - **No Request headers section?** Use Claude Code or `mcp-remote` (below), both send the header.
